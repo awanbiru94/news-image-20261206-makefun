@@ -93,7 +93,7 @@ def main():
     d.text(((bx0 + bx1) // 2, by0 + 122), "YEARS", font=sans_b(24), fill=NAVY, anchor="mm")
     for i, line in enumerate(wrap(d, "since the last U.S. military execution",
                                    sans(16), bx1 - bx0 - 48)):
-        d.text(((bx0 + bx1) // 2, by0 + 150 + i * 21), line, font=sans(16),
+        d.text(((bx0 + bx1) // 2, by0 + 142 + i * 21), line, font=sans(16),
                fill=(52, 54, 64), anchor="ma")
 
     d.line([36, 350, W - 36, 350], fill=RULE, width=2)
@@ -104,8 +104,8 @@ def main():
          "A truck tyre caught fire in the Jikeng Tunnel, trapping vehicles "
          "in smoke; 26 people died.", "▲"),
         ((194, 65, 12), "BALOCHISTAN  ·  PAKISTAN", "Mine attack kills eight hostages",
-         "Gunmen stormed Barrick's Reko Diq mine and seized hostages; an "
-         "Australian and two South Africans were among the dead.", "✹"),
+         "Gunmen stormed Barrick's Reko Diq mine; an Australian and two "
+         "South Africans were among the eight dead.", "✹"),
         ((21, 128, 61), "RIYADH  ·  SAUDI ARABIA", "Coalition answers Houthi threat",
          "The Saudi-led coalition launched a response as Yemen's Houthis "
          "threatened strikes on Riyadh.", "◆"),
